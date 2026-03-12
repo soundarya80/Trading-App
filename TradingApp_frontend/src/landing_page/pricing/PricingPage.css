@@ -1,0 +1,72 @@
+
+#pricingPage{
+  background:#0f172a;
+  color:#e5e7eb;
+  min-height:100vh;
+}
+
+.pricing-hero{
+  text-align:center;
+  padding:70px 20px;
+  border-bottom:1px solid #334155;
+}
+
+.pricing-hero h1{
+  color:white;
+  font-weight:700;
+}
+
+.pricing-hero p{
+  color:#cbd5f5;
+}
+
+.pricing-feature img{
+  width:300px;
+}
+
+.pricing-feature h3{
+  color:white;
+  margin-top:15px;
+}
+
+.pricing-feature p{
+  color:#cbd5f5;
+  font-size:15px;
+}
+
+.brokerage-section{
+  border-top:1px solid #334155;
+  margin-top:60px;
+}
+
+.brokerage-section h3{
+  color:white;
+}
+
+.brokerage-section ul{
+  color:#cbd5f5;
+}
+
+@media(max-width:768px){
+
+.pricing-feature{
+  margin-bottom:40px;
+}
+
+.pricing-hero h1{
+  font-size:28px;
+}
+
+}
+
+@media(max-width:480px){
+
+.pricing-hero h1{
+  font-size:22px;
+}
+
+.pricing-feature img{
+  width:60px;
+}
+
+}

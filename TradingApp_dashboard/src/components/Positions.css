@@ -1,0 +1,65 @@
+.positions-page {
+  padding: 25px;
+  background: #0f172a;
+  color: #e5e7eb;
+  min-height: 100vh;
+}
+
+.page-title {
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.positions-card {
+  background: #111827;
+  border-radius: 14px;
+  border: 1px solid #1f2937;
+  overflow: hidden;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.positions-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 800px;
+}
+
+.positions-table thead {
+  background: #1e293b;
+}
+
+.positions-table th {
+  padding: 14px;
+  text-align: left;
+  font-size: 13px;
+  color: #94a3b8;
+  text-transform: uppercase;
+}
+
+.positions-table td {
+  padding: 14px;
+  border-bottom: 1px solid #1f2937;
+  font-size: 14px;
+}
+
+.positions-table tbody tr:hover {
+  background: #1e293b;
+  transition: 0.2s;
+}
+
+.stock-name {
+  font-weight: 600;
+}
+
+.profit {
+  color: #00c853;
+  font-weight: 600;
+}
+
+.loss {
+  color: #ff5252;
+  font-weight: 600;
+}

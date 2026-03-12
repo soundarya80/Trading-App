@@ -1,0 +1,85 @@
+.orders-page {
+  min-height: 100vh;
+  background: #0f172a;
+  padding: 30px 20px;
+  color: #e5e7eb;
+}
+
+.orders-header h2 {
+  font-weight: 600;
+}
+
+.orders-header p {
+  color: #94a3b8;
+  margin-bottom: 25px;
+}
+
+.orders-card {
+  background: #111827;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #1f2937;
+}
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 700px;
+}
+
+.orders-table thead {
+  background: #1e293b;
+}
+
+.orders-table th {
+  text-align: left;
+  padding: 14px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #94a3b8;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.orders-table td {
+  padding: 14px;
+  border-bottom: 1px solid #1f2937;
+  font-size: 14px;
+}
+
+.orders-table tbody tr:hover {
+  background: #1e293b;
+  transition: 0.2s ease;
+}
+
+.badge-buy {
+  background: #052e16;
+  color: #00c853;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.badge-sell {
+  background: #3b0a0a;
+  color: #ff5252;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.price {
+  font-weight: 600;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 60px;
+  color: #64748b;
+}
+
+
+.table-wrapper {
+  overflow-x: auto;
+}

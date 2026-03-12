@@ -1,0 +1,177 @@
+.actions {
+  position: absolute;
+  right: 10px;
+  bottom: -45px;
+  display: flex;
+  gap: 8px;
+  background: #1f2937;
+  padding: 8px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+  z-index: 100; 
+}
+.watchlist-container {
+  background: #111827;
+  color: white;
+  padding: 20px;
+  border-radius: 12px;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.search-container {
+  display: flex;
+  align-items: center;
+  background: #1f2937;
+  padding: 10px 15px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+
+.search-icon {
+  margin-right: 8px;
+  color: #9ca3af;
+}
+
+.search {
+  background: transparent;
+  border: none;
+  outline: none;
+  color: white;
+  flex: 1;
+  font-size: 14px;
+}
+
+.counts {
+  font-size: 12px;
+  color: #9ca3af;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.watchlist-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  border-radius: 8px;
+  transition: 0.3s;
+  position: relative;
+}
+
+.watchlist-item:hover {
+  background: #1f2937;
+  cursor: pointer;
+}
+
+.item-left {
+  display: flex;
+  flex-direction: column;
+}
+
+.stock-name {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.stock-price {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.item-right {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.percent {
+  font-weight: 500;
+}
+
+.up {
+  color: #00c853;
+}
+
+.down {
+  color: #ff5252;
+}
+
+
+.buy-btn {
+  background: #00c853;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.sell-btn {
+  background: #ff5252;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.icon-btn {
+  background: #374151;
+  border: none;
+  padding: 6px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+}
+
+.chart-container {
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .watchlist-container {
+    padding: 10px;
+    height: 50vh;       
+    overflow-y: auto;   
+  }
+
+  .list {
+    max-height: 100%;  
+    overflow-y: auto;  
+  }
+
+  .watchlist-item {
+    flex-direction: column;
+    align-items: flex-start;
+    position: relative; 
+  }
+
+  .actions {
+    position: absolute; 
+    bottom: -50px;     
+    right: 0;
+    margin-top: 0;      
+    z-index: 100;
+  }
+}
+.watchlist-container::-webkit-scrollbar {
+  width: 6px;
+}
+
+.watchlist-container::-webkit-scrollbar-thumb {
+  background-color: #4caf50;
+  border-radius: 3px;
+}
+
+.watchlist-container::-webkit-scrollbar-track {
+  background: #1f2937; 
+}
